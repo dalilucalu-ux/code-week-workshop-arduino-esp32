@@ -40,7 +40,7 @@ Aus den bereitgestellten Referenzfotos lässt sich das Arduino als **UNO R4 WiFi
 
 - Einzel-LED: D8 → Vorwiderstand → Anode (langes Bein); Kathode (kurzes Bein) → GND.
 - Zwei LEDs: wie oben an D8 und D9, jede LED mit eigenem Vorwiderstand; gemeinsame Rückleitung zu GND.
-- Ampel: R → D2, Y → D3, G → D4, GND → GND.
+- Ampel: R → D9, Y → D8, G → D7, GND → GND.
 
 Der Widerstandswert ist anhand der gelieferten Nahaufnahme nicht sicher lesbar. Die Zeichnung nennt ihn deshalb nur **Vorwiderstand aus dem Set**. Die Ampelbelegung folgt den sichtbaren Modulaufdrucken und ist noch nicht elektrisch am echten Aufbau geprüft. Keine physische Abnahme der LED, des Ampelmoduls oder eines ESP32 wurde behauptet. Vor dem Workshop sind Widerstandswert, Modulspannung, Aktivlogik und alle vier Ampelverbindungen am Material zu prüfen.
 
@@ -48,7 +48,7 @@ Der Widerstandswert ist anhand der gelieferten Nahaufnahme nicht sicher lesbar. 
 
 - Einzel-LED: GPIO18 → Vorwiderstand → Anode; Kathode → GND.
 - Zwei LEDs: GPIO18 und GPIO19, jeweils mit eigenem Vorwiderstand; beide Kathoden → GND.
-- Ampelmodul: R → GPIO18, Y → GPIO19, G → GPIO21, GND → GND.
+- Ampelmodul: R → GPIO15, Y → GPIO2, G → GPIO5, GND → GND.
 - Das ESP32-WROOM-32 arbeitet mit 3,3-V-Logik. Keine 5-V-Signale an GPIOs anlegen.
 - Das DevKit ist quer über den Breadboard-Mittelkanal gezeichnet. Pinpositionen können je nach ESP32-Board abweichen; Beschriftung am echten Board prüfen. Das Ampelmodul erst anschließen, wenn 3,3-V-Kompatibilität, Versorgung und Aktivlogik bestätigt sind.
 
