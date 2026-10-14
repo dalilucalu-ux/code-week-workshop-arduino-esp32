@@ -4,7 +4,7 @@ Editierbarer Arbeitsplan für den 90-minütigen MakerLab-Workshop am 16. Oktober
 
 ## Lernziel
 
-Die Teilnehmenden lernen in kleinen Erfolgen, digitale Ausgänge zu steuern: eine LED einschalten, dieselbe LED blinken lassen, zwei LEDs abwechselnd blinken lassen und zum Schluss ein dreifarbiges Ampelmodul schalten. In der letzten Aufgabe beobachten die Teilnehmenden eine echte Ampel und programmieren deren Ablauf selbst. Die Website erklärt kurz den Code und zeigt zu jeder Aufgabe einen eigenen Steckplan.
+Die Teilnehmenden lernen in kleinen Erfolgen, digitale Ausgänge zu steuern: eine LED einschalten, dieselbe LED blinken lassen, zwei LEDs abwechselnd blinken lassen und zum Schluss ein dreifarbiges Ampelmodul schalten. In der letzten Aufgabe recherchieren die Teilnehmenden online Ampelphasen, halten Quellen fest und programmieren den Ablauf selbst. Die Website erklärt kurz den Code und zeigt zu jeder Aufgabe einen eigenen Steckplan.
 
 ## Ablauf
 
@@ -18,10 +18,10 @@ Die Teilnehmenden lernen in kleinen Erfolgen, digitale Ausgänge zu steuern: ein
 | 6 | Zwei LEDs abwechselnd blinken lassen | 14 min |
 | 7 | Ampelmodul anschließen | 10 min |
 | 8 | Ampelablauf programmieren | 18 min |
-| 9 | Ampel draußen beobachten und Ablauf selbst programmieren | 10 min |
+| 9 | Ampel online recherchieren und Ablauf selbst programmieren | 10 min |
 | 10 | Ergebnis zeigen und ausprobieren | 5 min |
 
-Die letzte Programmieraufgabe führt nach draußen: Die Teilnehmenden notieren die beobachtete Reihenfolge und Dauer der Ampelphasen und programmieren diese selbst, statt einen vorgegebenen Ablauf zu übernehmen. Beim Beobachten begleitet sie die Workshop-Leitung; sie bleiben auf dem Gehweg. Die Fortschrittsleiste zeigt erledigte Stationen. Der Stand wird pro Board getrennt im jeweiligen Browser gespeichert. Arduino UNO R4 WiFi und klassisches ESP32-DevKit haben eigene Codes und Steckpläne.
+Die letzte Programmieraufgabe führt ins Internet: Die Teilnehmenden halten ihre Quellen und recherchierten Ampelphasen in einer direkt ausfüllbaren Tabelle fest und programmieren den Ablauf selbst, statt einen vorgegebenen Ablauf zu übernehmen. Die Eingaben werden im Browser gespeichert. Die Fortschrittsleiste zeigt erledigte Stationen. Der Stand wird pro Board getrennt im jeweiligen Browser gespeichert. Arduino UNO R4 WiFi und klassisches ESP32-DevKit haben eigene Codes und Steckpläne.
 
 ## Stil und Bedienung
 
@@ -55,8 +55,8 @@ Der Widerstandswert ist anhand der gelieferten Nahaufnahme nicht sicher lesbar. 
 ## Abnahme und offene Punkte
 
 - [x] Reihenfolge: LED an → LED blinkt → zwei LEDs im Wechsel → Ampel
-- [x] Arduino IDE Code mit Kurz-Erklärung pro Projekt
-- [x] Eigene Abschlussaufgabe: echte Ampel beobachten, Phasen notieren und den Ablauf selbst programmieren
+- [x] Code-Grundlagen und editierbare Gerüste: Die Teilnehmenden schreiben die Befehle selbst
+- [x] Eigene Abschlussaufgabe: online Ampelphasen recherchieren, Quellen eintragen und den Ablauf selbst programmieren
 - [x] Je Projekt ein eigener beschrifteter Cartoon-Steckplan
 - [x] Nutzerfotos aus dem öffentlichen Website-Paket entfernt
 - [ ] Schaltungen und Ampelcode mit dem echten UNO R4 WiFi und Modul nachbauen
