@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1626bc">
+  <meta name="description" content="Dein Code-Week-Workshop: Programmiere LEDs und eine Ampel mit Arduino UNO R4 WiFi oder ESP32 DevKit.">
+  <title>LED & Ampel · Code Week Workshop</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Zum Inhalt springen</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#schritt-0" aria-label="Code Week Workshop, zurück zum Start"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span><span>CODE WEEK <small>RECKLINGHAUSEN</small></span></a>
+      <span class="header-tag">MAKERLAB · 90 MINUTEN</span>
+      <div class="board-switch" role="group" aria-label="Board wählen">
+        <button id="switch-esp32" type="button" data-board="esp32">ESP32</button>
+        <button id="switch-arduino" type="button" data-board="arduino">Arduino</button>
+      </div>
+    </div>
+    <div class="progress-shell" aria-label="Workshop-Fortschritt">
+      <div class="progress-label"><span>DEIN FORTSCHRITT</span><strong id="progress-text">0 von 9 Stationen</strong></div>
+      <div class="progress-track" role="progressbar" aria-label="Abgeschlossene Schritte" aria-valuemin="0" aria-valuemax="9" aria-valuenow="0" id="progress-track"><span id="progress-fill"></span></div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Workshop-Schritte">
+      <p class="eyebrow">DEINE MISSION</p>
+      <h2>Erst Licht.<br>Dann Ampel.</h2>
+      <nav id="step-nav" aria-label="Schritte"></nav>
+      <div class="sidebar-note"><span aria-hidden="true">✦</span><p>Du bestimmst das Tempo. Deinen Stand merken wir uns auf diesem Gerät.</p></div>
+    </aside>
+    <main id="content" tabindex="-1"><div id="step-content"></div></main>
+  </div>
+  <footer class="site-footer"><span>CODE WEEK RECKLINGHAUSEN 2026</span><span>Gymnasium Petrinum · MakerLab</span></footer>
+  <div id="announcer" class="sr-only" aria-live="polite"></div>
+</body>
+</html>
+
