@@ -21,20 +21,21 @@ Die Teilnehmenden lernen in kleinen Erfolgen, digitale Ausgänge zu steuern: ein
 | 9 | Ampel online recherchieren und Ablauf selbst programmieren | 10 min |
 | 10 | Ergebnis zeigen und ausprobieren | 5 min |
 
-Die letzte Programmieraufgabe führt ins Internet: Die Teilnehmenden halten ihre Quellen und recherchierten Ampelphasen in einer direkt ausfüllbaren Tabelle fest und programmieren den Ablauf selbst, statt einen vorgegebenen Ablauf zu übernehmen. Die Eingaben werden im Browser gespeichert. Die Fortschrittsleiste zeigt erledigte Stationen. Der Stand wird pro Board getrennt im jeweiligen Browser gespeichert. Arduino UNO R4 WiFi und klassisches ESP32-DevKit haben eigene Codes und Steckpläne.
+Die letzte Programmieraufgabe führt ins Internet: Die Teilnehmenden recherchieren Ampelphasen anhand des vorgegebenen Videos, halten sie in einer direkt ausfüllbaren Tabelle fest und programmieren den Ablauf selbst. Die Phaseneingaben werden im Browser gespeichert. Die Fortschrittsleiste zeigt erledigte Stationen. Der Stand wird im jeweiligen Browser gespeichert. Die Website wird für das Arduino UNO R4 WiFi erstellt. Alle vorhandenen Steckpläne bleiben unverändert; angepasst werden nur Code und dazugehörige Texte.
 
 ## Stil und Bedienung
 
 - Fröhliche Code-Week-Farben, kräftiges Blau und Gelb, Cyan und Pink als Akzente.
-- Eigene SVG-Steckpläne: Das Arduino liegt unter dem Breadboard; das ESP32-DevKit steckt quer über dem Mittelkanal des Breadboards.
-- Zu jeder praktischen Aufgabe ein eigener Plan; der Ampelplan beschriftet R, Y, G und GND.
+- Die vorhandenen Steckpläne unverändert verwenden.
+- Der Ampelplan zeigt die beschrifteten Anschlüsse R, Y, G und GND; Code und Erklärung richten sich nach diesen Anschlüssen.
+- Jedes Codefeld zeigt nur Pin-Deklarationen, `setup()` und eine leere oder kommentierte `loop()`-Grundstruktur. Die Teilnehmenden ergänzen die Befehle selbst; „Lösung anzeigen“ enthält den vollständigen Sketch.
 - Kurze Arbeitsanweisungen, Code zum Kopieren und knappe Erklärungen zu `pinMode`, `digitalWrite`, `delay` und `loop`.
 - Keine vom Nutzer bereitgestellten Fotos auf der Website. Nur selbst gezeichnete Vektorgrafiken und eine dekorative Cartoon-Illustration.
 - Responsive für Laptop und Handy, ohne Anmeldung; teilbar per öffentlichem Link und QR-Code.
 
 ## Hardwarestand
 
-Aus den bereitgestellten Referenzfotos lässt sich das Arduino als **UNO R4 WiFi** erkennen; auf dem Modul stehen die Anschlüsse **G, Y, R, GND**. Das genaue ESP32-Modell ist nicht bestätigt. Der ESP32-Plan zeigt daher als Vorlage ein klassisches **ESP32-DevKit mit ESP32-WROOM-32**. Nutzerfotos bleiben ausschließlich Referenz und werden nicht veröffentlicht.
+Aus den bereitgestellten Referenzfotos lässt sich das Arduino als **UNO R4 WiFi** erkennen; auf dem Modul stehen die Anschlüsse **G, Y, R, GND**. Nutzerfotos bleiben ausschließlich Referenz und werden nicht veröffentlicht.
 
 ### Vorgeschlagene Anschlüsse für die Arduino-Fassung
 
@@ -42,28 +43,22 @@ Aus den bereitgestellten Referenzfotos lässt sich das Arduino als **UNO R4 WiFi
 - Zwei LEDs: wie oben an D8 und D9, jede LED mit eigenem Vorwiderstand; gemeinsame Rückleitung zu GND.
 - Ampel: R → D9, Y → D8, G → D7, GND → GND.
 
-Der Widerstandswert ist anhand der gelieferten Nahaufnahme nicht sicher lesbar. Die Zeichnung nennt ihn deshalb nur **Vorwiderstand aus dem Set**. Die Ampelbelegung folgt den sichtbaren Modulaufdrucken und ist noch nicht elektrisch am echten Aufbau geprüft. Keine physische Abnahme der LED, des Ampelmoduls oder eines ESP32 wurde behauptet. Vor dem Workshop sind Widerstandswert, Modulspannung, Aktivlogik und alle vier Ampelverbindungen am Material zu prüfen.
-
-### ESP32-Vorlage
-
-- Einzel-LED: GPIO18 → Vorwiderstand → Anode; Kathode → GND.
-- Zwei LEDs: GPIO18 und GPIO19, jeweils mit eigenem Vorwiderstand; beide Kathoden → GND.
-- Ampelmodul: R → GPIO15, Y → GPIO2, G → GPIO5, GND → GND.
-- Das ESP32-WROOM-32 arbeitet mit 3,3-V-Logik. Keine 5-V-Signale an GPIOs anlegen.
-- Das DevKit ist quer über den Breadboard-Mittelkanal gezeichnet. Pinpositionen können je nach ESP32-Board abweichen; Beschriftung am echten Board prüfen. Das Ampelmodul erst anschließen, wenn 3,3-V-Kompatibilität, Versorgung und Aktivlogik bestätigt sind.
+Der Widerstandswert ist anhand der gelieferten Nahaufnahme nicht sicher lesbar. Die Zeichnung nennt ihn deshalb nur **Vorwiderstand aus dem Set**. Die Ampelbelegung folgt den sichtbaren Modulaufdrucken und ist noch nicht elektrisch am echten Aufbau geprüft. Vor dem Workshop sind Widerstandswert, Modulversorgung, Aktivlogik und alle vier Ampelverbindungen am Material zu prüfen.
 
 ## Abnahme und offene Punkte
 
 - [x] Reihenfolge: LED an → LED blinkt → zwei LEDs im Wechsel → Ampel
 - [x] Code-Grundlagen und editierbare Gerüste: Die Teilnehmenden schreiben die Befehle selbst
-- [x] Eigene Abschlussaufgabe: online Ampelphasen recherchieren, Quellen eintragen und den Ablauf selbst programmieren
-- [x] Je Projekt ein eigener beschrifteter Cartoon-Steckplan
+- [x] Eigene Abschlussaufgabe: online Ampelphasen recherchieren, notieren und den Ablauf selbst programmieren
+- [x] Den gesamten Website-Code auf Fehler und widersprüchliche Angaben prüfen; D8/D9-Verdrahtung und Codevorlagen angeglichen
+- [x] Fertige Code-Lösungen nur bei den Code-Aufgaben hinter „Lösung anzeigen“ anbieten
+- [x] Das gewünschte YouTube-Short für die Ampelrecherche direkt verlinken und Quellenformular entfernen
+- [x] Advanced-Modus mit Geheimcode `LICHTER-LOS`, Kreuzungsaufgabe mit zweiter Ampel und kurzer Freischaltanimation ergänzen; keine Anschlussbelegung oder Steckpläne für die zweite Ampel erfinden
+- [x] Den ESP32-Teil vollständig aus der Website entfernen
+- [x] Alle Codefelder auf Grundstrukturen ohne fertige Befehlsfolgen umstellen; vollständige Lösungen für alle Code-Aufgaben ergänzen
+- [x] Vorhandene Steckpläne unverändert beibehalten; keine neuen Pläne erstellt
 - [x] Nutzerfotos aus dem öffentlichen Website-Paket entfernt
-- [ ] Schaltungen und Ampelcode mit dem echten UNO R4 WiFi und Modul nachbauen
-- [ ] Widerstandswert und Ampel-Aktivlogik am Material bestätigen
-- [x] Generische ESP32-DevKit-Pläne und Code für LEDs und Ampel ergänzt
-- [ ] ESP32-Modell und GPIO-Beschriftung am Material bestätigen
-- [ ] Ampelmodul und Aktivlogik auf 3,3-V-Kompatibilität prüfen
+- [ ] Widerstandswert, Ampelmodul, Aktivlogik, Verkabelung und Ablauf am echten Arduino-Aufbau prüfen
 - [ ] Bedienung, gespeicherten Fortschritt und Darstellung auf Handy/Laptop final prüfen
 
 ## Veröffentlichung
